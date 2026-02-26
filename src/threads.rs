@@ -21,7 +21,7 @@ lazy_static::lazy_static! {
 	};
 
 	pub static ref THREADS_HALF: usize = {
-		(*THREADS_MAX as f64 / 2.0).floor() as usize
+                ((*THREADS_MAX as f64 / 2.0).floor() as usize).max(1)
 	};
 }
 
